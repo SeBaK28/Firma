@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Firma.Data/Firma.Data.csproj" Id="8faf50ad-635b-429d-8c52-be815aa87270" />
+  <Project Path="Firma.Interfaces/Firma.Interfaces.csproj" Id="c6da3ea1-e826-4258-a5c1-582884a7a72a" />
+  <Project Path="Firma.Intranet/Firma.Intranet.csproj" />
+  <Project Path="Firma.PortalWWW/Firma.PortalWWW.csproj" />
+  <Project Path="Firma.Services/Firma.Services.csproj" Id="cd94321a-5e34-4ca7-b47d-80c8e319d23f" />
+</Solution>

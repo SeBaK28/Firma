@@ -1,0 +1,150 @@
+﻿@{
+    ViewData["Title"] = "Luksusowy Wypoczynek";
+}
+
+<style>
+    /* Style specyficzne dla strony głównej Portalu */
+    .hero-section {
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1542314831-c6a4d14b8fc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') no-repeat center center;
+        background-size: cover;
+        height: 70vh;
+        min-height: 500px;
+        display: flex;
+        align-items: center;
+    }
+    .booking-bar {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        transform: translateY(50%);
+    }
+    .room-card img { height: 250px; object-fit: cover; }
+    .icon-box i { font-size: 2.5rem; color: #ffc107; }
+</style>
+
+<div class="hero-section position-relative mb-5">
+    <div class="container text-center text-white">
+        <h1 class="display-3 fw-bold mb-3">Zanurz się w luksusie</h1>
+        <p class="lead mb-0">Zarezerwuj swój wymarzony pobyt w sercu natury z dostępem do strefy SPA.</p>
+    </div>
+    
+    <div class="container position-absolute bottom-0 start-50 translate-middle-x z-1">
+        <div class="booking-bar">
+            <form class="row g-3 align-items-end" action="/Booking/Search" method="get">
+                <div class="col-md-3">
+                    <label class="form-label fw-bold small text-muted text-uppercase">Zameldowanie</label>
+                    <input type="date" class="form-control form-control-lg border-0 bg-light" name="checkIn">
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label fw-bold small text-muted text-uppercase">Wymeldowanie</label>
+                    <input type="date" class="form-control form-control-lg border-0 bg-light" name="checkOut">
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label fw-bold small text-muted text-uppercase">Osoby</label>
+                    <select class="form-select form-select-lg border-0 bg-light" name="guests">
+                        <option value="1">1 Dorosły</option>
+                        <option value="2" selected>2 Dorosłych</option>
+                        <option value="3">Rodzina (2+1)</option>
+                        <option value="4">Rodzina (2+2)</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-warning btn-lg w-100 fw-bold text-uppercase">Szukaj pokoi</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div style="height: 60px;"></div>
+
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Nasze Apartamenty</h2>
+        <p class="text-muted">Wybierz przestrzeń idealnie dopasowaną do Twoich potrzeb.</p>
+    </div>
+    
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm room-card">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top rounded-0" alt="Apartament Premium">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="card-title fw-bold mb-0">Apartament Premium</h5>
+                        <span class="badge bg-dark">od 450 zł / noc</span>
+                    </div>
+                    <p class="card-text text-muted small">Przestronny apartament z widokiem na las, prywatnym tarasem i dostępem do strefy VIP.</p>
+                    <ul class="list-inline text-muted small mb-4">
+                        <li class="list-inline-item"><i class="bi bi-wifi"></i> WiFi</li>
+                        <li class="list-inline-item"><i class="bi bi-tv"></i> Smart TV</li>
+                        <li class="list-inline-item"><i class="bi bi-wind"></i> Klimatyzacja</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-dark w-100">Zobacz szczegóły</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm room-card">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top rounded-0" alt="Pokój Standard">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="card-title fw-bold mb-0">Pokój Standard</h5>
+                        <span class="badge bg-dark">od 280 zł / noc</span>
+                    </div>
+                    <p class="card-text text-muted small">Przytulny pokój dwuosobowy, idealny na weekendowy wypad we dwoje. Wysoki standard wykończenia.</p>
+                    <ul class="list-inline text-muted small mb-4">
+                        <li class="list-inline-item"><i class="bi bi-wifi"></i> WiFi</li>
+                        <li class="list-inline-item"><i class="bi bi-cup-hot"></i> Minibar</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-dark w-100">Zobacz szczegóły</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm room-card">
+                <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="card-img-top rounded-0" alt="Apartament Prezydencki">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="card-title fw-bold mb-0">Apartament Prezydencki</h5>
+                        <span class="badge bg-warning text-dark">od 1200 zł / noc</span>
+                    </div>
+                    <p class="card-text text-muted small">Najwyższy wymiar luksusu. Ponad 100m2 powierzchni, prywatne jacuzzi na tarasie i obsługa konsjerża.</p>
+                    <ul class="list-inline text-muted small mb-4">
+                        <li class="list-inline-item"><i class="bi bi-star-fill text-warning"></i> VIP</li>
+                        <li class="list-inline-item"><i class="bi bi-water"></i> Jacuzzi</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-dark w-100">Zobacz szczegóły</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="bg-light py-5 mt-5">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-5">Dlaczego LuxeStay?</h2>
+        <div class="row g-4">
+            <div class="col-md-3 icon-box">
+                <i class="bi bi-droplet-half mb-3 d-block"></i>
+                <h5 class="fw-bold">Strefa Wellness</h5>
+                <p class="text-muted small">Darmowy nielimitowany dostęp do basenów i saun.</p>
+            </div>
+            <div class="col-md-3 icon-box">
+                <i class="bi bi-cup-hot mb-3 d-block"></i>
+                <h5 class="fw-bold">Fine Dining</h5>
+                <p class="text-muted small">Restauracja nagradzana gwiazdkami Michelin.</p>
+            </div>
+            <div class="col-md-3 icon-box">
+                <i class="bi bi-car-front mb-3 d-block"></i>
+                <h5 class="fw-bold">Prywatny Transfer</h5>
+                <p class="text-muted small">Darmowy dowóz z lotniska dla gości VIP.</p>
+            </div>
+            <div class="col-md-3 icon-box">
+                <i class="bi bi-shield-check mb-3 d-block"></i>
+                <h5 class="fw-bold">Bezpieczeństwo</h5>
+                <p class="text-muted small">Całodobowa ochrona i dyskrecja gwarantowana.</p>
+            </div>
+        </div>
+    </div>
+</div>

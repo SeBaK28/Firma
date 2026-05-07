@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD94321A-5E34-4CA7-B47D-80C8E319D23F}|Firma.Services\\Firma.Services.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.services\\cms\\aktualnoscservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD94321A-5E34-4CA7-B47D-80C8E319D23F}|Firma.Services\\Firma.Services.csproj|solutionrelative:firma.services\\cms\\aktualnoscservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.portalwww\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|solutionrelative:firma.portalwww\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.portalwww\\dependencyinjectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|solutionrelative:firma.portalwww\\dependencyinjectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.portalwww\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|solutionrelative:firma.portalwww\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.portalwww\\firma.portalwww.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|solutionrelative:firma.portalwww\\firma.portalwww.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6DA3EA1-E826-4258-A5C1-582884A7A72A}|Firma.Interfaces\\Firma.Interfaces.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.interfaces\\cms\\iaktualnoscservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6DA3EA1-E826-4258-A5C1-582884A7A72A}|Firma.Interfaces\\Firma.Interfaces.csproj|solutionrelative:firma.interfaces\\cms\\iaktualnoscservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.portalwww\\controllers\\aktualnosccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|solutionrelative:firma.portalwww\\controllers\\aktualnosccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.portalwww\\controllers\\rodzajemenucomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|solutionrelative:firma.portalwww\\controllers\\rodzajemenucomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.portalwww\\controllers\\sklepcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|solutionrelative:firma.portalwww\\controllers\\sklepcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.portalwww\\views\\shared\\rodzajemenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|solutionrelative:firma.portalwww\\views\\shared\\rodzajemenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.portalwww\\views\\shared\\_skleplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|solutionrelative:firma.portalwww\\views\\shared\\_skleplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|c:\\users\\akornatka\\desktop\\piab\\zajecia\\firma\\firma.portalwww\\views\\sklep\\components\\rodzajemenucomponent\\rodzajemenucomponent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27D9D148-44B3-1FDA-31C2-1F8152583B1F}|Firma.PortalWWW\\Firma.PortalWWW.csproj|solutionrelative:firma.portalwww\\views\\sklep\\components\\rodzajemenucomponent\\rodzajemenucomponent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Firma.PortalWWW",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Firma.PortalWWW.csproj",
+              "RelativeDocumentMoniker": "Firma.PortalWWW\\Firma.PortalWWW.csproj",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Firma.PortalWWW.csproj",
+              "RelativeToolTip": "Firma.PortalWWW\\Firma.PortalWWW.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-28T14:40:30.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Program.cs",
+              "RelativeDocumentMoniker": "Firma.PortalWWW\\Program.cs",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Program.cs",
+              "RelativeToolTip": "Firma.PortalWWW\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T14:24:56.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DependencyInjectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\DependencyInjectionFactory.cs",
+              "RelativeDocumentMoniker": "Firma.PortalWWW\\DependencyInjectionFactory.cs",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\DependencyInjectionFactory.cs",
+              "RelativeToolTip": "Firma.PortalWWW\\DependencyInjectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T14:20:27.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AktualnoscService.cs",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.Services\\CMS\\AktualnoscService.cs",
+              "RelativeDocumentMoniker": "Firma.Services\\CMS\\AktualnoscService.cs",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.Services\\CMS\\AktualnoscService.cs",
+              "RelativeToolTip": "Firma.Services\\CMS\\AktualnoscService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T14:04:02.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAktualnoscService.cs",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.Interfaces\\CMS\\IAktualnoscService.cs",
+              "RelativeDocumentMoniker": "Firma.Interfaces\\CMS\\IAktualnoscService.cs",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.Interfaces\\CMS\\IAktualnoscService.cs",
+              "RelativeToolTip": "Firma.Interfaces\\CMS\\IAktualnoscService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T13:49:33.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AktualnoscController.cs",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Controllers\\AktualnoscController.cs",
+              "RelativeDocumentMoniker": "Firma.PortalWWW\\Controllers\\AktualnoscController.cs",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Controllers\\AktualnoscController.cs",
+              "RelativeToolTip": "Firma.PortalWWW\\Controllers\\AktualnoscController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T13:01:45.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Firma.PortalWWW\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Firma.PortalWWW\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCMAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T13:01:35.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SklepController.cs",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Controllers\\SklepController.cs",
+              "RelativeDocumentMoniker": "Firma.PortalWWW\\Controllers\\SklepController.cs",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Controllers\\SklepController.cs",
+              "RelativeToolTip": "Firma.PortalWWW\\Controllers\\SklepController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T13:00:14.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_SklepLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Views\\Shared\\_SklepLayout.cshtml",
+              "RelativeDocumentMoniker": "Firma.PortalWWW\\Views\\Shared\\_SklepLayout.cshtml",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Views\\Shared\\_SklepLayout.cshtml",
+              "RelativeToolTip": "Firma.PortalWWW\\Views\\Shared\\_SklepLayout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-28T12:57:47.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RodzajeMenu.cshtml",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Views\\Shared\\RodzajeMenu.cshtml",
+              "RelativeDocumentMoniker": "Firma.PortalWWW\\Views\\Shared\\RodzajeMenu.cshtml",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Views\\Shared\\RodzajeMenu.cshtml",
+              "RelativeToolTip": "Firma.PortalWWW\\Views\\Shared\\RodzajeMenu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-28T12:54:44.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RodzajeMenuComponent.cshtml",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Views\\Sklep\\Components\\RodzajeMenuComponent\\RodzajeMenuComponent.cshtml",
+              "RelativeDocumentMoniker": "Firma.PortalWWW\\Views\\Sklep\\Components\\RodzajeMenuComponent\\RodzajeMenuComponent.cshtml",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Views\\Sklep\\Components\\RodzajeMenuComponent\\RodzajeMenuComponent.cshtml",
+              "RelativeToolTip": "Firma.PortalWWW\\Views\\Sklep\\Components\\RodzajeMenuComponent\\RodzajeMenuComponent.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-28T12:54:15.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RodzajeMenuComponent.cs",
+              "DocumentMoniker": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Controllers\\RodzajeMenuComponent.cs",
+              "RelativeDocumentMoniker": "Firma.PortalWWW\\Controllers\\RodzajeMenuComponent.cs",
+              "ToolTip": "C:\\Users\\akornatka\\Desktop\\PIAB\\Zajecia\\Firma\\Firma.PortalWWW\\Controllers\\RodzajeMenuComponent.cs",
+              "RelativeToolTip": "Firma.PortalWWW\\Controllers\\RodzajeMenuComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T12:45:29.287Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
